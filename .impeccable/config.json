@@ -1,0 +1,26 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-12-02T05:07:12.788Z",
+        "reason": "Claude, from evidence: flagged boxes are taste-skill kit parts (UI panels whose fragments sit inset by absolute .stage offsets, ruled .rows by spec, full-bleed section grounds); the browser layout and consistency checks passed at 5 widths"
+      },
+      {
+        "rule": "buried-raster",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-12-02T05:23:30.467Z",
+        "reason": "Claude, from evidence: the opacity-0 screenshots are the second view of each project's browser frame, shown by its screen switch (crossfade); clicked through in Chrome and both views render"
+      }
+    ]
+  }
+}

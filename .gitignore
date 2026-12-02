@@ -1,0 +1,11 @@
+node_modules
+.next
+out
+out-art
+.impeccable/review
+.impeccable/questions
+.impeccable/mocks
+.impeccable/config.local.json
+tsconfig.tsbuildinfo
+.vercel
+.env*
